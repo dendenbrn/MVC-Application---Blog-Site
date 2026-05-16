@@ -1,0 +1,27 @@
+@model BlogActivity.Models.Post
+
+@{
+    ViewData["Title"] = "Post Details";
+}
+
+<h1><strong>Post Details</strong></h1>
+
+<div>
+    <h2>@Model.Title</h2>
+
+    <p>
+        <strong>Author:</strong> @Model.Author
+    </p>
+
+    <p>
+        <strong>Content:</strong>
+    </p>
+
+    <p>
+        @Model.Content
+    </p>
+</div>
+
+<a asp-controller="Blog" asp-action="Index">
+    Back to Blog Posts
+</a>
